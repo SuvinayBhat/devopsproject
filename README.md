@@ -46,8 +46,8 @@ This External IP will be the one which can be used to run Angular app after depl
 
 ![alt text](./resources/images/ingress.JPG)
 
-REST_URI: `from/Groot/of/PlanetX`
-RESPONSE: `Hello Groot from PlantX`
+REST_URI: `from/Hello-this-is-our-devops-project/of/DevOps`
+RESPONSE: `Hi devops project you are being received.`
 
 ## 3. Dockerfile
 

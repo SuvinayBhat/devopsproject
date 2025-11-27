@@ -1,4 +1,4 @@
 export const environment = {
   production: true,
-  baseUrl: "http://<IP FROM INGRESS EXTERNAL IP>/"
+  baseUrl: "http://4.224.132.248"
 };

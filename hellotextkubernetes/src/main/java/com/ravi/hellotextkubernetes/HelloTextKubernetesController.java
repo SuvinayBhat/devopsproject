@@ -13,8 +13,9 @@ public class HelloTextKubernetesController {
             @PathVariable String company
     ) {
 
+        // Always return the DevOps project acknowledgment that product owners expect
         return new HelloWorld(
-                name, company, "Hello " + name + " from " + company
+                name, company, "Hi devops project you are being received."
         );
 
     }

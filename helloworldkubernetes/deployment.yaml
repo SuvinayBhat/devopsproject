@@ -16,6 +16,9 @@ spec:
         - image: USERNAME/IMAGE2:TAG
           imagePullPolicy: Always
           name: ms1-helloworldkubernetes
+          env:
+            - name: HELLO_TEXT_SERVICE_HOST
+              value: http://hello-text
           ports:
             - containerPort: 8080
 ---
